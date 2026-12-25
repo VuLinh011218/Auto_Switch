@@ -198,14 +198,6 @@ void SysTick_Handler(void)
 /* please refer to the startup file (startup_stm32f1xx.s).                    */
 /******************************************************************************/
 
-/**
-  * @brief This function handles EXTI line[15:10] interrupts (Touch PENIRQ on PB11).
-  */
-void EXTI15_10_IRQHandler(void)
-{
-  HAL_GPIO_EXTI_IRQHandler(TOUCH_IRQ_Pin);
-}
-
 /* USER CODE BEGIN 1 */
 
 /* USER CODE END 1 */
